@@ -107,7 +107,7 @@
       },
       {
         "name": "winflexbison",
-        "version": "2.5.25",
+        "version": "2.5.26",
         "source": "https://github.com/lexxmark/winflexbison",
         "licence": "https://github.com/lexxmark/winflexbison/blob/master/flex/src/COPYING",
         "spdx_license": "BSD-3-Clause AND GPL-3.0-or-later"
