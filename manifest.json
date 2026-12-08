@@ -121,7 +121,7 @@
       },
       {
         "name": "postgresql",
-        "version": "['18.7', '17.12', '16.16', '15.20', '14.25']",
+        "version": "['19.0', '18.7', '17.12', '16.16', '15.20']",
         "source": "https://ftp.postgresql.org/pub/source/",
         "licence": "https://www.postgresql.org/about/licence/",
         "spdx_license": "PostgreSQL"
