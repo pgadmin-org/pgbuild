@@ -42,7 +42,7 @@ jobs:
         version: ${{ fromJSON(needs.get-versions.outputs.POSTGRESQL_VERSION) }}
         arch: [arm64, x86_64]
 
-    runs-on: ${{ matrix.arch == 'arm64' && 'macos-15' || 'macos-15-intel' }}
+    runs-on: ${{ matrix.arch == 'arm64' && 'macos-26' || 'macos-26-intel' }}
 
     env:
       OPENSSL_VERSION: ${{ needs.get-versions.outputs.OPENSSL_VERSION }}

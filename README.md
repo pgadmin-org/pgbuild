@@ -198,7 +198,7 @@ and the run would be rejected outright.
 
 Windows builds target x86\_64 and run on `windows-latest`. macOS builds are
 produced separately for each architecture rather than as universal binaries:
-arm64 on `macos-15`, and x86\_64 on `macos-15-intel`. All three are free hosted
+arm64 on `macos-26`, and x86\_64 on `macos-26-intel`. All three are free hosted
 runners for public repositories.
 
 Every macOS build sets `MACOSX_DEPLOYMENT_TARGET=14.0`, because pgAdmin
